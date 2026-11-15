@@ -31,5 +31,5 @@ root -> left ->right = new Treenode(3);
  int ans = minBST(root);
  cout<<ans;
 
-
+return 0;
 }
