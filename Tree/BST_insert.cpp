@@ -44,4 +44,6 @@ root -> left ->right = new Treenode(3);
 root = insertIntoBST(root, 5);
 cout << root->data;
 
+
+return 0;
 }
