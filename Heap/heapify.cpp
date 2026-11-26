@@ -1,19 +1,13 @@
 #include<bits/stdc++.h>
 using namespace std;
 class heap{
+
     public:
     int  arr[50];
     int size = 0;
     heap(){
         arr[0] = -1;
         size = 0;
-    }
-
-
-    void print(){
-        for(int i =1;i<=size;i++){
-            cout<<arr[i]<<" ";
-        }
     }
 };
 
@@ -36,8 +30,6 @@ if(largest  != i){
     }
 
 int main(){
-heap h;
-
 int arr[6] = {-1,54,53,55,52,50};
 int n = 5;
 for(int i = n/2;i>0;i--) {
