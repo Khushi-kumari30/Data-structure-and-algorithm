@@ -1,9 +1,11 @@
 #include<bits/stdc++.h>
 using namespace std;
+
 class heap{
     public:
     int  arr[50];
     int size = 0;
+
     heap(){
         arr[0] = -1;
         size = 0;
@@ -69,6 +71,4 @@ h.insert(54);
 h.deletee();
 h.print();
 return 0;
-
-
 }
