@@ -3,7 +3,7 @@ using namespace std;
 
 class Solution {
 public:
-    static int kthSmallest(vector<int>& arr, int k) {
+    int kthSmallest(vector<int>& arr, int k) {
 
         priority_queue<int> pq;
 
