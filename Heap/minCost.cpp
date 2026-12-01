@@ -17,7 +17,6 @@ using namespace std;
 
             int sum = a + b;
             cost += sum;
-
             pq.push(sum);
         }
         return cost;
